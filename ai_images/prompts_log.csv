@@ -1,0 +1,26 @@
+filename,group,prompt,model
+g1_01.png,g1,"Dashcam view in Vietnam, daytime urban street, a child emerging from behind a parked bus, realistic road scene, realistic lighting, high detail, 16:9",stabilityai/sdxl-turbo
+g1_02.png,g1,"Dashcam view in Vietnam, daytime urban street, a child emerging from behind a parked bus, realistic road scene, realistic lighting, high detail, 16:9",stabilityai/sdxl-turbo
+g1_03.png,g1,"Dashcam view in Vietnam, daytime urban street, a child emerging from behind a parked bus, realistic road scene, realistic lighting, high detail, 16:9",stabilityai/sdxl-turbo
+g1_04.png,g1,"Dashcam view in Vietnam, daytime urban street, a child emerging from behind a parked bus, realistic road scene, realistic lighting, high detail, 16:9",stabilityai/sdxl-turbo
+g1_05.png,g1,"Dashcam view in Vietnam, daytime urban street, a child emerging from behind a parked bus, realistic road scene, realistic lighting, high detail, 16:9",stabilityai/sdxl-turbo
+g2_01.png,g2,"Dashcam view in Vietnam at night, heavy rain, wet reflective road, a pedestrian crossing near a bus, realistic urban traffic scene, high detail, 16:9",stabilityai/sdxl-turbo
+g2_02.png,g2,"Dashcam view in Vietnam at night, heavy rain, wet reflective road, a pedestrian crossing near a bus, realistic urban traffic scene, high detail, 16:9",stabilityai/sdxl-turbo
+g2_03.png,g2,"Dashcam view in Vietnam at night, heavy rain, wet reflective road, a pedestrian crossing near a bus, realistic urban traffic scene, high detail, 16:9",stabilityai/sdxl-turbo
+g2_04.png,g2,"Dashcam view in Vietnam at night, heavy rain, wet reflective road, a pedestrian crossing near a bus, realistic urban traffic scene, high detail, 16:9",stabilityai/sdxl-turbo
+g2_05.png,g2,"Dashcam view in Vietnam at night, heavy rain, wet reflective road, a pedestrian crossing near a bus, realistic urban traffic scene, high detail, 16:9",stabilityai/sdxl-turbo
+g3_01.png,g3,"Dashcam view in a narrow residential alley in Vietnam, daytime, pedestrians walking, parked cars on both sides, realistic street scene, high detail, 16:9",stabilityai/sdxl-turbo
+g3_02.png,g3,"Dashcam view in a narrow residential alley in Vietnam, daytime, pedestrians walking, parked cars on both sides, realistic street scene, high detail, 16:9",stabilityai/sdxl-turbo
+g3_03.png,g3,"Dashcam view in a narrow residential alley in Vietnam, daytime, pedestrians walking, parked cars on both sides, realistic street scene, high detail, 16:9",stabilityai/sdxl-turbo
+g3_04.png,g3,"Dashcam view in a narrow residential alley in Vietnam, daytime, pedestrians walking, parked cars on both sides, realistic street scene, high detail, 16:9",stabilityai/sdxl-turbo
+g3_05.png,g3,"Dashcam view in a narrow residential alley in Vietnam, daytime, pedestrians walking, parked cars on both sides, realistic street scene, high detail, 16:9",stabilityai/sdxl-turbo
+g4_01.png,g4,"Dashcam view on a Vietnamese road in dense fog, limited visibility, a bus and cars ahead, realistic weather, realistic traffic scene, high detail, 16:9",stabilityai/sdxl-turbo
+g4_02.png,g4,"Dashcam view on a Vietnamese road in dense fog, limited visibility, a bus and cars ahead, realistic weather, realistic traffic scene, high detail, 16:9",stabilityai/sdxl-turbo
+g4_03.png,g4,"Dashcam view on a Vietnamese road in dense fog, limited visibility, a bus and cars ahead, realistic weather, realistic traffic scene, high detail, 16:9",stabilityai/sdxl-turbo
+g4_04.png,g4,"Dashcam view on a Vietnamese road in dense fog, limited visibility, a bus and cars ahead, realistic weather, realistic traffic scene, high detail, 16:9",stabilityai/sdxl-turbo
+g4_05.png,g4,"Dashcam view on a Vietnamese road in dense fog, limited visibility, a bus and cars ahead, realistic weather, realistic traffic scene, high detail, 16:9",stabilityai/sdxl-turbo
+g5_01.png,g5,"Dashcam view in Vietnam during rush hour, dense traffic, buses, cars, pedestrians, busy urban road, realistic lighting, high detail, 16:9",stabilityai/sdxl-turbo
+g5_02.png,g5,"Dashcam view in Vietnam during rush hour, dense traffic, buses, cars, pedestrians, busy urban road, realistic lighting, high detail, 16:9",stabilityai/sdxl-turbo
+g5_03.png,g5,"Dashcam view in Vietnam during rush hour, dense traffic, buses, cars, pedestrians, busy urban road, realistic lighting, high detail, 16:9",stabilityai/sdxl-turbo
+g5_04.png,g5,"Dashcam view in Vietnam during rush hour, dense traffic, buses, cars, pedestrians, busy urban road, realistic lighting, high detail, 16:9",stabilityai/sdxl-turbo
+g5_05.png,g5,"Dashcam view in Vietnam during rush hour, dense traffic, buses, cars, pedestrians, busy urban road, realistic lighting, high detail, 16:9",stabilityai/sdxl-turbo
